@@ -38,7 +38,7 @@ function isPalindrome(str) {
     return str === reversed;
 }
 
-// Example
+
 console.log(isPalindrome("madam")); // Output: true
 console.log(isPalindrome("hello")); // Output: false
 
